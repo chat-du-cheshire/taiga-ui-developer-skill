@@ -1,11 +1,29 @@
 # Mobile Components (`@taiga-ui/addon-mobile`)
 
-| Name | Description | Lines |
-|------|-------------|-------|
-| [BottomSheet](mobile/bottom-sheet.md) | A non-modal draggable sheet | 320 |
-| [MobileCalendar](mobile/mobile-calendar.md) | A calendar for mobile devices. It is used in date picker controls on mobile devices if tuiMobileC... | 528 |
-| [PullToRefresh](mobile/pull-to-refresh.md) | Component to refresh content after pull top. It emulates appearance of native iOS and Android com... | 256 |
-| [SheetDialog](mobile/sheet-dialog.md) | A mobile draggable sheet dialog | 670 |
-| [SwipeActions](mobile/swipe-actions.md) | Component should be used on mobile devices only | 523 |
-| [TabBar](mobile/tab-bar.md) | Component for creating mobile navigation | 253 |
-| [KeyboardService](mobile/keyboard-service.md) | A service that allows hiding and showing virtual keyboard programmatically on both Android and iO... | 57 |
+## BottomSheet
+A non-modal draggable sheet
+- Read [bottom-sheet.md](mobile/bottom-sheet.md)
+
+## KeyboardService
+A service that allows hiding and showing virtual keyboard programmatically on both Android and iOS devices Does nothing on devices with no virtual keyboard or when input is not focused
+- Read [keyboard-service.md](mobile/keyboard-service.md)
+
+## MobileCalendar
+A calendar for mobile devices. It is used in date picker controls on mobile devices if tuiMobileCalendar directive is applied. You can use TUI_CALENDAR_DATE_STREAM token to set value from outside (...
+- Read [mobile-calendar.md](mobile/mobile-calendar.md)
+
+## PullToRefresh
+Component to refresh content after pull top. It emulates appearance of native iOS and Android components It emits (pulled) event when the pull threshold is reached. You can set that threshold in pi...
+- Read [pull-to-refresh.md](mobile/pull-to-refresh.md)
+
+## SheetDialog
+A mobile draggable sheet dialog
+- Read [sheet-dialog.md](mobile/sheet-dialog.md)
+
+## SwipeActions
+Component should be used on mobile devices only.
+- Read [swipe-actions.md](mobile/swipe-actions.md)
+
+## TabBar
+Component for creating mobile navigation.
+- Read [tab-bar.md](mobile/tab-bar.md)

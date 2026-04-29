@@ -1,14 +1,37 @@
 # Chart Components (`@taiga-ui/addon-charts`)
 
-| Name | Description | Lines |
-|------|-------------|-------|
-| [ArcChart](charts/arc-chart.md) | <tui-arc-chart class="chart" [max]="max" [maxLabel]="maxLabel" [minLabel]="minLabel" [size]="size... | 192 |
-| [Axes](charts/axes.md) | Just axes for charts | 309 |
-| [Bar](charts/bar.md) | A bar for bar chart | 124 |
-| [BarChart](charts/bar-chart.md) | Bar chart that can be used as a content to axes  | 218 |
-| [BarSet](charts/bar-set.md) | A group of bars for bar chart | 257 |
-| [LegendItem](charts/legend-item.md) | A button for a legend of ring or pie charts | 276 |
-| [LineChart](charts/line-chart.md) | <tui-axes class="axes" [horizontalLines]="3" [verticalLines]="5" > | 402 |
-| [LineDaysChart](charts/line-days-chart.md) | Line chart but for days | 484 |
-| [PieChart](charts/pie-chart.md) | <tui-pie-chart class="chart" [size]="size" [value]="value" [(activeItemIndex)]="activeItemIndex" /> | 175 |
-| [RingChart](charts/ring-chart.md) | <tui-ring-chart class="chart" [size]="size" [value]="value" [(activeItemIndex)]="activeItemIndex" /> | 157 |
+## ArcChart
+- Read [arc-chart.md](charts/arc-chart.md)
+
+## Axes
+Just axes for charts
+- Read [axes.md](charts/axes.md)
+
+## BarChart
+Bar chart that can be used as a content to axes .
+- Read [bar-chart.md](charts/bar-chart.md)
+
+## BarSet
+A group of bars for bar chart
+- Read [bar-set.md](charts/bar-set.md)
+
+## Bar
+A bar for bar chart
+- Read [bar.md](charts/bar.md)
+
+## LegendItem
+A button for a legend of ring or pie charts
+- Read [legend-item.md](charts/legend-item.md)
+
+## LineChart
+- Read [line-chart.md](charts/line-chart.md)
+
+## LineDaysChart
+Line chart but for days
+- Read [line-days-chart.md](charts/line-days-chart.md)
+
+## PieChart
+- Read [pie-chart.md](charts/pie-chart.md)
+
+## RingChart
+- Read [ring-chart.md](charts/ring-chart.md)
